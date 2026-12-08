@@ -15,13 +15,14 @@
 | --- | --- | --- |
 | 0 | [공인 IP 하나로 운영망과 개발망을 연결하는 구조 이해하기](network-infrastructure-article.md) | 전체 구조 개요 |
 | 1 | [회사에서 운영 중인 환경으로 네트워크 이해하기](articles/network/network-infrastructure-understanding.md) | 회사망과 서버망의 경계 |
-| 2 | [FortiGate의 SSH 포트포워딩과 접근 정책 이해하기](articles/network/fortigate-ssh-port-forwarding.md) | SSH, VIP, 방화벽 정책 |
-| 3 | [FortiGate Virtual Server의 HTTPS 도메인 분기 이해하기](articles/network/fortigate-https-host-routing.md) | HTTPS, 도메인별 분기 |
+| 2 | [FortiGate의 SSH 포트포워딩과 접근 정책 이해하기](articles/firewall/fortigate-ssh-port-forwarding.md) | SSH, VIP, 방화벽 정책 |
+| 3 | [FortiGate Virtual Server의 HTTPS 도메인 분기 이해하기](articles/firewall/fortigate-https-host-routing.md) | HTTPS, 도메인별 분기 |
 | 4 | [공인 IP 하나에서 운영·개발 HTTPS를 분리하기 어려운 이유](articles/network/single-public-ip-production-development-https-routing.md) | 운영·개발 HTTPS 분리 |
 | 5 | [Nginx·Docker의 요청 전달과 포트 구조 이해하기](articles/network/nginx-docker-request-routing.md) | Nginx, Docker 포트 |
 | 6 | [서비스 확장과 네트워크 접속 문제 점검하기](articles/network/network-service-expansion-and-troubleshooting.md) | 서비스 추가, 접속 문제 점검 |
 
 시리즈 목차만 따로 보려면 [네트워크 운영 경험](articles/network/README.md)을 참고하세요.
+방화벽(FortiGate) 글만 모아 보려면 [방화벽 운영 경험](articles/firewall/README.md)을 참고하세요.
 
 ## 학습 노트
 
@@ -37,6 +38,7 @@
 ├── README.md
 ├── network-infrastructure-article.md   # 네트워크 구조 개요
 ├── articles/
+│   ├── firewall/                       # 방화벽(FortiGate) 운영
 │   └── network/                        # 네트워크 운영 시리즈
 └── learning/                           # 학습 노트
     └── network/                        # 네트워크 학습 노트
