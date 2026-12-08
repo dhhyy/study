@@ -1,12 +1,12 @@
 ---
 title: 공인 IP 하나로 운영망과 개발망을 연결하는 구조 이해하기
-status: ready
+status: published
 created: 2026-10-23
 updated: 2026-10-26
 tags:
   - network
   - infrastructure
-published_url:
+published_url: https://github.com/dhhyy/study/blob/develop/network-infrastructure-article.md
 ---
 
 <h1 style="text-align: center;">공인 IP 하나로 운영망과 개발망을 연결하는 구조 이해하기</h1>
