@@ -12,3 +12,11 @@
 
 - [FortiGate 대략적인 구성](articles/firewall/fortigate-overview.md) — 구성 원칙과 회사망·서버망 구성도
 - [FortiGate VIP 구성과 방화벽 정책](articles/firewall/fortigate-vip-policy.md) — SSH 포트포워딩 VIP와 방화벽 정책 등록
+
+## Mosquitto 운영
+
+## VM 관리
+
+## Terraform
+
+## 운영 도구 제작
