@@ -10,4 +10,6 @@
 
 | 글 | 다루는 내용 |
 | --- | --- |
-| [FortiGate Virtual Server의 HTTPS 도메인 분기 이해하기](articles/firewall/fortigate-https-host-routing.md) | 공인 IP 하나에서 HTTPS 요청을 도메인별 내부 서버로 나누기 |
+| [방화벽 운영 경험](articles/firewall/README.md) | 회사망과 분리된 서버망에 FortiGate를 도입한 배경 |
+| [FortiGate 대략적인 구성](articles/firewall/fortigate-overview.md) | 구성 원칙과 회사망·서버망 구성도 |
+| [FortiGate VIP 구성과 방화벽 정책](articles/firewall/fortigate-vip-policy.md) | SSH 포트포워딩 VIP와 방화벽 정책 등록 |
